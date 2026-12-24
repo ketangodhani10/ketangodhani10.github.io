@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ketankumar Godhani — Mobile Games</title>
+  <meta name="description" content="Official developer page for Siege Bounce and mobile arcade games by Ketankumar Godhani." />
+  <style>
+    :root {
+      --bg: #0b121a;
+      --card: #131e2b;
+      --border: #233447;
+      --text: #eef4fa;
+      --muted: #9fb2c7;
+      --gold: #f5b942;
+      --gold-dark: #d99416;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #152638 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      flex: 1;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    }
+    .game-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .game-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--gold);
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: #4ade80;
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .card p {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 11px 20px;
+      border-radius: 10px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-primary {
+      background: linear-gradient(180deg, var(--gold), var(--gold-dark));
+      color: #141008;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .support h2 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+    .support a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .support a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    footer a { color: var(--muted); text-decoration: none; margin: 0 8px; }
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">Indie Mobile Game Studio</div>
+      <h1>Ketankumar Godhani</h1>
+      <p>Fast-paced 3D arcade games crafted for Android.</p>
+    </header>
+
+    <section class="card">
+      <div class="game-header">
+        <div class="game-title">Siege Bounce</div>
+        <span class="tag">Live on Google Play</span>
+      </div>
+      <p>
+        Hold the line in Siege Bounce, a fast-paced 3D arcade bounce-defense game where every angle counts.
+        Drag to aim, unleash cosmic orb volleys, master bank shots, and trigger explosive chain combos before enemies reach your gate.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.wtpl.siegebounce" target="_blank" rel="noopener">
+          Get it on Google Play
+        </a>
+        <a class="btn btn-secondary" href="https://ketangodhani10.github.io/siege-bounce-privacy/">
+          Privacy Policy
+        </a>
+      </div>
+    </section>
+
+    <section class="card support">
+      <h2>Support &amp; Contact</h2>
+      <p style="margin-bottom: 8px;">
+        Need help, found a bug, or have feedback? Reach out anytime:
+      </p>
+      <a href="mailto:ketan.godhani10@gmail.com">ketan.godhani10@gmail.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Ketankumar Godhani</span>
+    &middot;
+    <a href="https://ketangodhani10.github.io/siege-bounce-privacy/">Privacy Policy</a>
+    &middot;
+    <a href="/app-ads.txt">app-ads.txt</a>
+  </footer>
+</body>
+</html>
