@@ -542,13 +542,17 @@
         const cardAttr = app.pageUrl
           ? "card clickable" data-page-url="${app.pageUrl}"
           : "card";
+
+        const dataPageUrlAttr = app.pageUrl
+          ?  "data-page-url='${app.pageUrl}'"
+          : "";
         
         const titleHtml = app.pageUrl
           ? <a href="${app.pageUrl}" style="color: inherit; text-decoration: none;">${app.name}</a>
           : app.name;
         
         return `
-          <article class="${cardAttr}">
+          <article class="${cardAttr}" ${dataPageUrlAttr}>
             <div class="card-media">
               ${mediaHtml}
               <span class="status-tag ${statusClass}">${app.status}</span>
