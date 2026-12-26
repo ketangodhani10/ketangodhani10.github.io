@@ -1,13 +1,15 @@
 # Ketankumar Godhani
 
-> Independent Mobile app and game studio building and utility apps.
+> Independent mobile app and game studio building 3D arcade games, puzzle games, and utility apps for Android.
 
 ## Games
-- [Siege Bounce](https://ketangodhani10.github.io/siege-bounce/): Fast-paced 3D mobile arcade action game for Android. Play Store: https://play.google.com/store/apps/details?id=com.wtpl.siegebounce
+- [Siege Bounce](https://ketangodhani10.github.io/siege-bounce/): Fast-paced 3D mobile arcade bounce-defense game for Android. Play Store: https://play.google.com/store/apps/details?id=com.wtpl.siegebounce
+- [Slide Number Puzzle](https://play.google.com/store/apps/details?id=com.winsometechnosys.slidenumberpuzzle): Free classic sliding number riddle and brain puzzle game for Android.
 
 ## Apps
-- (future apps here with their page URL and Play Store link)
+- [Siege Bounce](https://ketangodhani10.github.io/siege-bounce/): Fast-paced 3D mobile arcade bounce-defense game for Android. Play Store: https://play.google.com/store/apps/details?id=com.wtpl.siegebounce
 
 ## Official Links
-- [Google Play Developer Page](https://play.google.com/store/apps/developer?id=Ketankumar+Godhani&hl=en_IN)
+- [Studio Website](https://ketangodhani10.github.io/)
+- [Google Play Developer Page](https://play.google.com/store/apps/developer?id=Ketankumar+Godhani)
 - [Official YouTube Channel](https://www.youtube.com/@winsometechnosys)
