@@ -48,7 +48,7 @@
         "publisher": {
           "@type": "Organization",
           "@id": "https://ketangodhani10.github.io/#organization",
-	  "name": "Ketankumar Godhani",
+          "name": "Ketankumar Godhani",
           "url": "https://ketangodhani10.github.io/"
         },
         "offers": {
@@ -98,7 +98,7 @@
             "@type": "Question",
             "name": "What game engine was used to build Siege Bounce?",
             "acceptedAnswer": {
-	    "@type": "Answer",
+              "@type": "Answer",
               "text": "Siege Bounce was developed using the Godot Engine for smooth 3D physics and lightweight mobile performance."
             }
           },
@@ -143,7 +143,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 40px;
+      margin-bottom: 32px;
       font-size: 0.95rem;
     }
     nav a {
@@ -151,22 +151,35 @@
       text-decoration: none;
     }
     nav a:hover { color: var(--text); }
+
+    /* Horizontal Hero Layout */
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 36px 28px;
-      text-align: center;
+      padding: 28px;
       margin-bottom: 32px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 28px;
+      align-items: center;
+      text-align: left;
+    }
+    .hero-media {
+      width: 100%;
     }
     .hero-img {
       width: 100%;
-      max-height: 360px;
+      aspect-ratio: 16 / 10;
       object-fit: cover;
       border-radius: 12px;
       border: 1px solid var(--border);
-      margin-bottom: 22px;
       display: block;
+    }
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
     }
     .badge {
       display: inline-block;
@@ -176,28 +189,42 @@
       color: var(--accent-2);
       font-size: 0.85rem;
       font-weight: 600;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
     h1 {
-      margin: 0 0 12px;
-      font-size: clamp(2rem, 4vw, 2.8rem);
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 3.5vw, 2.45rem);
       line-height: 1.15;
     }
     .subtitle {
-      max-width: 650px;
-      margin: 0 auto 24px;
+      margin: 0 0 22px;
       color: var(--muted);
-      font-size: 1.08rem;
+      font-size: 1.02rem;
     }
     .cta-row {
       display: flex;
       gap: 12px;
-      justify-content: center;
+      justify-content: flex-start;
       flex-wrap: wrap;
     }
+    @media (max-width: 720px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 24px 20px;
+        gap: 20px;
+      }
+      .hero-content {
+        align-items: center;
+      }
+      .cta-row {
+        justify-content: center;
+      }
+    }
+
     .btn {
       display: inline-block;
-      padding: 13px 24px;
+      padding: 12px 22px;
       border-radius: 10px;
       font-weight: 700;
       text-decoration: none;
@@ -279,29 +306,34 @@
   <div class="container">
     <nav aria-label="Primary Navigation">
       <a href="https://ketangodhani10.github.io/">&larr; All Apps &amp; Games</a>
-      <a href="https://ketangodhani10.github.io/siege-bounce-privacy/" target="_blank">Privacy Policy</a>
+      <a href="https://ketangodhani10.github.io/siege-bounce-privacy/" target="_blank" rel="noopener">Privacy Policy</a>
     </nav>
 
     <header class="hero">
-      <img
-        class="hero-img"
-        src="https://play-lh.googleusercontent.com/pcsb/AEecphboqHUk7ZiluhhcXVd28uK0zxvlOhjiZvCvwdAP76GH04SgH0xtkLstuiZ_K2DVvHmIBvcWdxFTzoCb-mhLMJloVvi5U_s"
-        alt="Siege Bounce: 3D Arcade game banner"
-      />
-      <span class="badge">Free 3D Offline Android Arcade Game</span>
-      <h1>Siege Bounce: 3D Arcade</h1>
-      <p class="subtitle">
-        Hold the line in a fast-paced 3D arcade bounce-defense game where every angle counts. Drag to aim, unleash cosmic orb volleys, master bank shots, and trigger explosive chain combos.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.wtpl.siegebounce" target="_blank" rel="noopener">
-          Download on Google Play
-        </a>
-	<a class="btn btn-secondary" href="https://www.youtube.com/@winsometechnosys" target="_blank" rel="noopener">
-          Watch on YouTube
-        </a>
+      <div class="hero-media">
+        <img
+          class="hero-img"
+          src="https://play-lh.googleusercontent.com/pcsb/AEecphboqHUk7ZiluhhcXVd28uK0zxvlOhjiZvCvwdAP76GH04SgH0xtkLstuiZ_K2DVvHmIBvcWdxFTzoCb-mhLMJloVvi5U_s"
+          alt="Siege Bounce: 3D Arcade game banner"
+        />
+      </div>
+      <div class="hero-content">
+        <span class="badge">Free 3D Offline Android Arcade Game</span>
+        <h1>Siege Bounce: 3D Arcade</h1>
+        <p class="subtitle">
+          Hold the line in a fast-paced 3D arcade bounce-defense game where every angle counts. Drag to aim, unleash cosmic orb volleys, master bank shots, and trigger explosive chain combos.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.wtpl.siegebounce" target="_blank" rel="noopener">
+            Download on Google Play
+          </a>
+          <a class="btn btn-secondary" href="https://www.youtube.com/@winsometechnosys" target="_blank" rel="noopener">
+            Watch on YouTube
+          </a>
+        </div>
       </div>
     </header>
+
     <main>
       <section aria-labelledby="about-heading">
         <h2 id="about-heading">About Siege Bounce</h2>
@@ -312,12 +344,11 @@
         </p>
       </section>
 
-      
       <section aria-labelledby="trailer-heading">
         <h2 id="trailer-heading">Official Gameplay Trailer</h2>
         <div class="video-wrap">
           <iframe
-            src="https://www.youtube.com/watch?v=IJAfsxCaMH8"
+            src="https://www.youtube.com/embed/IJAfsxCaMH8"
             title="Siege Bounce 3D Mobile Arcade Game Gameplay Trailer"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen>
@@ -391,7 +422,7 @@
       <p>
         &copy; 2026 Ketankumar Godhani &middot;
         <a href="https://ketangodhani10.github.io/">More Apps &amp; Games</a> &middot;
-        <a href="https://ketangodhani10.github.io/siege-bounce-privacy/">Privacy Policy</a>
+        <a href="https://ketangodhani10.github.io/siege-bounce-privacy/" target="_blank" rel="noopener">Privacy Policy</a>
       </p>
     </footer>
   </div>
