@@ -1,0 +1,16 @@
+# Siege Bounce: 3D Arcade
+
+> Fast-paced 3D offline mobile arcade action game for Android built with the Godot Engine.
+
+- Genre: 3D Arcade, Action, Casual
+- Platform: Android (Phones, Tablets, Foldables, Chromebook)
+- Play Mode: Single-player, offline friendly
+- Price: Free
+- Package ID: com.wtpl.siegebounce
+- Gameplay: Precision bounce physics, dodging moving traps, and smashing dynamic obstacles.
+
+## Official Links
+- [Google Play Store](https://play.google.com/store/apps/details?id=com.wtpl.siegebounce): Official Android download page.
+- [Game Landing Page](https://ketangodhani10.github.io/siege-bounce/): Overview, trailer, specs, and FAQs.
+- [Privacy Policy](https://ketangodhani10.github.io/siege-bounce-privacy/): Official privacy policy for Siege Bounce.
+- [All Studio Apps & Games](https://ketangodhani10.github.io/): Main developer hub.
