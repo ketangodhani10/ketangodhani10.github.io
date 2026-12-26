@@ -516,18 +516,6 @@
         playStoreUrl: "https://play.google.com/store/apps/details?id=com.winsometechnosys.slidenumberpuzzle",
         privacyUrl: "https://docs.google.com/document/d/14K0UBbt5_fG_unthvfrlE26m2rc8LlmQZ7-AhPIapaI/edit?tab=t.0"
       }
-      /* Example for adding your next app:
-      ,{
-        name: "Wild Bounce",
-        genre: "3D Arcade • Ricochet Action",
-        status: "Coming Soon",
-        statusType: "soon",
-        description: "Aim, bounce, and defend across wild 3D worlds with elemental orbs and epic boss battles.",
-        imageUrl: "images/wild-bounce.png",
-        playStoreUrl: "",
-        privacyUrl: ""
-      }
-      */
     ];
 
     const appsEl = document.getElementById("apps-container");
@@ -552,14 +540,15 @@
           : "";
 
         const cardAttr = app.pageUrl
-          ? class="card clickable" data-page-url="${app.pageUrl}"
-          : class="card";
+          ? "card clickable" data-page-url="${app.pageUrl}"
+          : "card";
+        
         const titleHtml = app.pageUrl
           ? <a href="${app.pageUrl}" style="color: inherit; text-decoration: none;">${app.name}</a>
           : app.name;
         
         return `
-          <article ${cardAttr}>
+          <article class="${cardAttr}">
             <div class="card-media">
               ${mediaHtml}
               <span class="status-tag ${statusClass}">${app.status}</span>
