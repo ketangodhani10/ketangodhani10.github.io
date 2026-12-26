@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Siege Bounce: 3D Arcade – Fast-Paced Offline Android Game</title>
-  <meta name="description" content="Download Siege Bounce: 3D Arcade for Android. A fast-paced 3D offline arcade action game with crisp bounce physics, dynamic obstacles, and responsive controls." />
+  <meta name="description" content="Download Siege Bounce: 3D Arcade for Android. A fast-paced 3D offline arcade bounce-defense game with crisp physics, dynamic obstacles, and explosive chain combos." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://ketangodhani10.github.io/siege-bounce/" />
   <link rel="describedby" href="https://ketangodhani10.github.io/siege-bounce/llms.txt" type="text/markdown" />
@@ -12,11 +12,13 @@
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Siege Bounce: 3D Arcade – Offline 3D Android Game" />
-  <meta property="og:description" content="Bounce, dodge, and smash through dynamic obstacles in this fast-paced 3D offline arcade action game for Android." />
+  <meta property="og:description" content="Hold the line in a fast-paced 3D arcade bounce-defense game where every angle counts. Drag to aim, unleash cosmic orb volleys, and trigger explosive chain combos." />
   <meta property="og:url" content="https://ketangodhani10.github.io/siege-bounce/" />
+  <meta property="og:image" content="https://play-lh.googleusercontent.com/pcsb/AEecphboqHUk7ZiluhhcXVd28uK0zxvlOhjiZvCvwdAP76GH04SgH0xtkLstuiZ_K2DVvHmIBvcWdxFTzoCb-mhLMJloVvi5U_s" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Siege Bounce: 3D Arcade (Android)" />
-  <meta name="twitter:description" content="Fast-paced 3D mobile arcade action game built with Godot Engine for Android phones, tablets, and foldables." />
+  <meta name="twitter:description" content="Fast-paced 3D mobile arcade bounce-defense game built with Godot Engine for Android phones, tablets, and foldables." />
+  <meta name="twitter:image" content="https://play-lh.googleusercontent.com/pcsb/AEecphboqHUk7ZiluhhcXVd28uK0zxvlOhjiZvCvwdAP76GH04SgH0xtkLstuiZ_K2DVvHmIBvcWdxFTzoCb-mhLMJloVvi5U_s" />
 
   <!-- App-Specific Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -28,7 +30,7 @@
         "@id": "https://ketangodhani10.github.io/siege-bounce/#app",
         "name": "Siege Bounce",
         "alternateName": "Siege Bounce: 3D Arcade",
-        "description": "Siege Bounce is a fast-paced 3D mobile arcade action game for Android featuring responsive bounce physics, moving traps, and dynamic obstacles designed for quick offline sessions.",
+        "description": "Siege Bounce is a fast-paced 3D mobile arcade bounce-defense game for Android featuring responsive bounce physics, bank shots, cosmic orb volleys, and explosive chain combos.",
         "genre": ["Arcade", "Action", "Casual"],
         "gamePlatform": ["Android", "Android Tablet", "Chromebook"],
         "operatingSystem": "ANDROID",
@@ -37,6 +39,7 @@
         "isAccessibleForFree": true,
         "inLanguage": ["en", "pt-BR", "es-419", "hi", "id", "de", "ja"],
         "url": "https://ketangodhani10.github.io/siege-bounce/",
+        "image": "https://play-lh.googleusercontent.com/pcsb/AEecphboqHUk7ZiluhhcXVd28uK0zxvlOhjiZvCvwdAP76GH04SgH0xtkLstuiZ_K2DVvHmIBvcWdxFTzoCb-mhLMJloVvi5U_s",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.wtpl.siegebounce",
         "installUrl": "https://play.google.com/store/apps/details?id=com.wtpl.siegebounce",
         "author": {
@@ -45,7 +48,7 @@
         "publisher": {
           "@type": "Organization",
           "@id": "https://ketangodhani10.github.io/#organization",
-          "name": "Ketankumar Godhani",
+	  "name": "Ketankumar Godhani",
           "url": "https://ketangodhani10.github.io/"
         },
         "offers": {
@@ -64,7 +67,7 @@
             "name": "What kind of game is Siege Bounce?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Siege Bounce is a fast-paced 3D mobile arcade action game for Android. Players time their bounces, weave past moving traps, and smash through dynamic obstacles in quick, skill-based runs."
+              "text": "Siege Bounce is a fast-paced 3D mobile arcade bounce-defense game for Android. Players drag to aim, unleash orb volleys, master bank shots, and trigger explosive chain combos."
             }
           },
           {
@@ -95,7 +98,7 @@
             "@type": "Question",
             "name": "What game engine was used to build Siege Bounce?",
             "acceptedAnswer": {
-              "@type": "Answer",
+	    "@type": "Answer",
               "text": "Siege Bounce was developed using the Godot Engine for smooth 3D physics and lightweight mobile performance."
             }
           },
@@ -155,6 +158,15 @@
       padding: 36px 28px;
       text-align: center;
       margin-bottom: 32px;
+    }
+    .hero-img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 22px;
+      display: block;
     }
     .badge {
       display: inline-block;
@@ -271,27 +283,31 @@
     </nav>
 
     <header class="hero">
+      <img
+        class="hero-img"
+        src="https://play-lh.googleusercontent.com/pcsb/AEecphboqHUk7ZiluhhcXVd28uK0zxvlOhjiZvCvwdAP76GH04SgH0xtkLstuiZ_K2DVvHmIBvcWdxFTzoCb-mhLMJloVvi5U_s"
+        alt="Siege Bounce: 3D Arcade game banner"
+      />
       <span class="badge">Free 3D Offline Android Arcade Game</span>
       <h1>Siege Bounce: 3D Arcade</h1>
       <p class="subtitle">
-        Bounce, dodge, and smash through dynamic obstacles in a fast-paced 3D mobile arcade game built for crisp physics, quick reflexes, and instant pick-up-and-play action on Android.
+        Hold the line in a fast-paced 3D arcade bounce-defense game where every angle counts. Drag to aim, unleash cosmic orb volleys, master bank shots, and trigger explosive chain combos.
       </p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.wtpl.siegebounce" rel="noopener">
           Download on Google Play
         </a>
-        <a class="btn btn-secondary" href="https://www.youtube.com/@winsometechnosys" rel="noopener">
+	<a class="btn btn-secondary" href="https://www.youtube.com/@winsometechnosys" rel="noopener">
           Watch on YouTube
         </a>
       </div>
     </header>
-
     <main>
       <section aria-labelledby="about-heading">
         <h2 id="about-heading">About Siege Bounce</h2>
         <p>
-          <strong>Siege Bounce</strong> is an indie 3D arcade action game for Android developed with the Godot Engine.
-          Players time high-speed bounces, weave past moving traps, and break through escalating obstacles as the pace intensifies.
+          <strong>Siege Bounce</strong> is an indie 3D arcade bounce-defense game for Android developed with the Godot Engine.
+          Drag to aim, unleash cosmic orb volleys, master bank shots, and smash through escalating obstacles as the pace intensifies.
           Whether you have two minutes or an hour, Siege Bounce is built for smooth, lightweight performance across Android phones, tablets, and foldables.
         </p>
       </section>
@@ -313,9 +329,9 @@
         <h2 id="features-heading">Key Features</h2>
         <ul>
           <li><strong>Fast-Paced 3D Arcade Action:</strong> Precision bounce mechanics with satisfying impact and responsive controls.</li>
-          <li><strong>Dynamic Challenges:</strong> Escalating obstacle patterns, moving traps, and shifting environments that test timing and reflexes.</li>
+          <li><strong>Dynamic Challenges:</strong> Escalating obstacle patterns, bank-shot angles, and shifting hazards that test timing and strategy.</li>
           <li><strong>Play Anytime, Anywhere:</strong> Lightweight single-player performance built for quick offline sessions.</li>
-          <li><strong>Easy to Learn, Hard to Master:</strong> Intuitive controls paired with a high skill ceiling for score chasers.</li>
+          <li><strong>Easy to Learn, Hard to Master:</strong> Intuitive drag-to-aim controls paired with a high skill ceiling for score chasers.</li>
           <li><strong>Multi-Device Support:</strong> Plays smoothly on Android smartphones, tablets, foldables, and compatible Chromebooks.</li>
         </ul>
       </section>
@@ -325,7 +341,7 @@
         <table>
           <tbody>
             <tr><th>Title</th><td>Siege Bounce: 3D Arcade</td></tr>
-            <tr><th>Genre</th><td>3D Arcade, Action, Casual</td></tr>
+            <tr><th>Genre</th><td>3D Arcade, Bounce Defense, Action, Casual, Offline</td></tr>
             <tr><th>Platform</th><td>Android (Phones, Tablets, Foldables, Chromebook)</td></tr>
             <tr><th>Play Mode</th><td>Single-player (Offline friendly)</td></tr>
             <tr><th>Price</th><td>Free to play</td></tr>
@@ -341,7 +357,7 @@
 
         <div class="faq-item">
           <h3>What kind of game is Siege Bounce?</h3>
-          <p>Siege Bounce is a fast-paced 3D mobile arcade action game for Android focused on precision bounce physics, dodging moving hazards, and smashing through dynamic obstacles.</p>
+          <p>Siege Bounce is a fast-paced 3D mobile arcade bounce-defense game for Android focused on precision bounce physics, bank shots, and explosive chain combos.</p>
         </div>
 
         <div class="faq-item">
