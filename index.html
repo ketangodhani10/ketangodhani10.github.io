@@ -230,6 +230,10 @@
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
+    .card.clickable {
+      cursor: pointer;
+    }
+
     .card:hover {
       transform: translateY(-4px);
       border-color: var(--border-hover);
@@ -496,6 +500,7 @@
         description:
           "Hold the line in a fast-paced 3D arcade bounce-defense game where every angle counts. Drag to aim, unleash cosmic orb volleys, master bank shots, and trigger explosive chain combos.",
         imageUrl: "https://play-lh.googleusercontent.com/pcsb/AEecphboqHUk7ZiluhhcXVd28uK0zxvlOhjiZvCvwdAP76GH04SgH0xtkLstuiZ_K2DVvHmIBvcWdxFTzoCb-mhLMJloVvi5U_s",
+        pageUrl: "siege-bounce/",
         playStoreUrl: "https://play.google.com/store/apps/details?id=com.wtpl.siegebounce",
         privacyUrl: "https://ketangodhani10.github.io/siege-bounce-privacy/"
       },
@@ -507,6 +512,7 @@
         description:
           "Slide Number puzzle, Free Riddle Puzzle is a magic maths game to improve your brain. Hit on the number moves the tile position and you need to re-arrange all of them in sequential order.",
         imageUrl: "https://play-lh.googleusercontent.com/kN5U87tG3fHb4Ot7fdTjFMiN7XOrEi9SaQlYh-AuIASXwmf-Fk4SbpkZ3upJrMorkF0wntHNBX5Jj9NLfteSgQ",
+        pageUrl: "",
         playStoreUrl: "https://play.google.com/store/apps/details?id=com.winsometechnosys.slidenumberpuzzle",
         privacyUrl: "https://docs.google.com/document/d/14K0UBbt5_fG_unthvfrlE26m2rc8LlmQZ7-AhPIapaI/edit?tab=t.0"
       }
@@ -545,14 +551,21 @@
           ? `<a class="btn btn-secondary" href="${app.privacyUrl}" target="_blank">Privacy Policy</a>`
           : "";
 
+        const cardAttr = app.pageUrl
+          ? class="card clickable" data-page-url="${app.pageUrl}"
+          : class="card";
+        const titleHtml = app.pageUrl
+          ? <a href="${app.pageUrl}" style="color: inherit; text-decoration: none;">${app.name}</a>
+          : app.name;
+        
         return `
-          <article class="card">
+          <article ${cardAttr}>
             <div class="card-media">
               ${mediaHtml}
               <span class="status-tag ${statusClass}">${app.status}</span>
             </div>
             <div class="card-body">
-              <div class="game-title">${app.name}</div>
+              <div class="game-title">${titleHtml}</div>
               <div class="game-genre">${app.genre}</div>
               <p>${app.description}</p>
               <div class="actions">${playBtn}${privacyBtn}</div>
@@ -576,6 +589,13 @@
     btnList.addEventListener("click", () => setView("list"));
 
     renderApps();
+    
+    appsEl.addEventListener("click", (e) => {
+      if (e.target.closest("a, button")) return;
+      const card = e.target.closest(".card[data-page-url]");
+      if (card) window.location.href = card.dataset.pageUrl;
+    });
+    
     try {
       const saved = localStorage.getItem("appsViewMode");
       if (saved === "list") setView("list");
