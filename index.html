@@ -28,7 +28,7 @@
         }
       ]
     }
-</script>
+  </script>
   <style>
     :root {
       --bg: #050912;
@@ -230,14 +230,14 @@
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
-    .card.clickable {
-      cursor: pointer;
-    }
-
     .card:hover {
       transform: translateY(-4px);
       border-color: var(--border-hover);
       background: var(--card-hover);
+    }
+
+    .card.clickable {
+      cursor: pointer;
     }
 
     .card-media {
@@ -309,6 +309,11 @@
       font-weight: 800;
       color: var(--gold);
       margin-bottom: 4px;
+    }
+
+    .game-title a {
+      color: inherit;
+      text-decoration: none;
     }
 
     .game-genre {
@@ -463,7 +468,14 @@
         </div>
       </div>
 
-      <section id="apps-container" class="apps-container" aria-label="Apps list"></section>
+      <section id="apps-container" class="apps-container" aria-label="Apps list">
+        <noscript>
+          <ul>
+            <li><a href="siege-bounce/">Siege Bounce — 3D Arcade Bounce Defense (Android)</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.winsometechnosys.slidenumberpuzzle">Slide Number Puzzle (Android)</a></li>
+          </ul>
+        </noscript>
+      </section>
 
       <section class="support-card">
         <div>
@@ -476,20 +488,14 @@
 
     <footer>
       <span>&copy; 2026 Ketankumar Godhani</span>
-     <!-- &middot;
-      <a href="https://ketangodhani10.github.io/siege-bounce-privacy/" target="_blank">Privacy Policy</a>
-      &middot;
-      <a href="https://ketangodhani10.github.io/app-ads.txt" target="_blank">app-ads.txt</a>
-      -->
     </footer>
   </div>
 
   <script>
     // =========================================================================
     // 1. APPS LIST — Add future games/apps by adding another object below!
-    //    For imageUrl, paste either:
-    //    - A local path in this repo, e.g. "images/siege-bounce.png"
-    //    - Or a direct image URL (right-click your Play Store icon/banner -> Copy image address)
+    //    Set pageUrl to the app's subfolder (e.g. "siege-bounce/") to make
+    //    clicking the card open its dedicated landing page.
     // =========================================================================
     const APPS = [
       {
@@ -516,6 +522,19 @@
         playStoreUrl: "https://play.google.com/store/apps/details?id=com.winsometechnosys.slidenumberpuzzle",
         privacyUrl: "https://docs.google.com/document/d/14K0UBbt5_fG_unthvfrlE26m2rc8LlmQZ7-AhPIapaI/edit?tab=t.0"
       }
+      /* Example for adding your next app:
+      ,{
+        name: "Wild Bounce",
+        genre: "3D Arcade • Ricochet Action",
+        status: "Coming Soon",
+        statusType: "soon",
+        description: "Aim, bounce, and defend across wild 3D worlds with elemental orbs and epic boss battles.",
+        imageUrl: "images/wild-bounce.png",
+        pageUrl: "wild-bounce/",
+        playStoreUrl: "",
+        privacyUrl: ""
+      }
+      */
     ];
 
     const appsEl = document.getElementById("apps-container");
@@ -527,32 +546,29 @@
       countEl.textContent = APPS.length;
       appsEl.innerHTML = APPS.map((app) => {
         const statusClass = app.statusType === "live" ? "status-live" : "status-soon";
+        const safeName = app.name.replace(/'/g, "\\'");
         const mediaHtml = app.imageUrl
           ? `<img src="${app.imageUrl}" alt="${app.name} artwork" loading="lazy"
-               onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'media-fallback',textContent:'${app.name.replace(/'/g, "\\'")}'}))">`
+               onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'media-fallback',textContent:'${safeName}'}))">`
           : `<div class="media-fallback">${app.name}</div>`;
+
+        const cardAttr = app.pageUrl
+          ? `class="card clickable" data-page-url="${app.pageUrl}"`
+          : `class="card"`;
+
+        const titleHtml = app.pageUrl
+          ? `<a href="${app.pageUrl}">${app.name}</a>`
+          : app.name;
 
         const playBtn = app.playStoreUrl
           ? `<a class="btn btn-primary" href="${app.playStoreUrl}" target="_blank" rel="noopener">Get it on Google Play</a>`
           : "";
         const privacyBtn = app.privacyUrl
-          ? `<a class="btn btn-secondary" href="${app.privacyUrl}" target="_blank">Privacy Policy</a>`
+          ? `<a class="btn btn-secondary" href="${app.privacyUrl}" target="_blank" rel="noopener">Privacy Policy</a>`
           : "";
 
-        const cardAttr = app.pageUrl
-          ? "card clickable"
-          : "card";
-
-        const dataPageUrlAttr = app.pageUrl
-          ?  "data-page-url='${app.pageUrl}'"
-          : "";
-        
-        const titleHtml = app.pageUrl
-          ? <a href="${app.pageUrl}" style="color: inherit; text-decoration: none;">${app.name}</a>
-          : app.name;
-        
         return `
-          <article class="${cardAttr}" ${dataPageUrlAttr}>
+          <article ${cardAttr}>
             <div class="card-media">
               ${mediaHtml}
               <span class="status-tag ${statusClass}">${app.status}</span>
@@ -581,14 +597,13 @@
     btnGrid.addEventListener("click", () => setView("grid"));
     btnList.addEventListener("click", () => setView("list"));
 
-    renderApps();
-    
     appsEl.addEventListener("click", (e) => {
       if (e.target.closest("a, button")) return;
       const card = e.target.closest(".card[data-page-url]");
       if (card) window.location.href = card.dataset.pageUrl;
     });
-    
+
+    renderApps();
     try {
       const saved = localStorage.getItem("appsViewMode");
       if (saved === "list") setView("list");
